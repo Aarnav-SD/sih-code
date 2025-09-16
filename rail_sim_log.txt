@@ -1,0 +1,93 @@
+{"type": "SESSION_START", "ts": 0, "topology_file": "data/topology.json", "timetable_file": "data/timetable.csv"}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "12001", "dir": "UP", "block": "B_UP1", "remaining_m": 1669.9503156711476, "dwell_s": 90}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "12002", "dir": "DN", "block": "B_DN1", "remaining_m": 1688.229465017993, "dwell_s": 90}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "57412", "dir": "UP", "block": "B_UP2", "remaining_m": 1811.0753700032367, "dwell_s": 60}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "57413", "dir": "DN", "block": "B_DN2", "remaining_m": 1697.466294057036, "dwell_s": 60}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "40011", "dir": "UP", "block": "B_UP3", "remaining_m": 1975.1575284650016, "dwell_s": 45}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "40012", "dir": "DN", "block": "B_DN3", "remaining_m": 1900.6771078188601, "dwell_s": 45}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "12999", "dir": "UP", "block": "B_UP4", "remaining_m": 1996.638308694917, "dwell_s": 90}
+{"ts": 0, "type": "TRAIN_LOAD", "train": "12998", "dir": "DN", "block": "B_DN4", "remaining_m": 1802.0894724506365, "dwell_s": 90}
+{"ts": 0, "type": "HOLD", "train": "12002", "until": 120}
+{"ts": 0, "type": "PROCEED", "train": "12001"}
+{"ts": 5, "type": "HOLD", "train": "40011", "until": 125}
+{"ts": 5, "type": "PROCEED", "train": "40012"}
+{"ts": 10, "type": "HOLD", "train": "12999", "until": 130}
+{"ts": 15, "type": "HOLD", "train": "40012", "until": 135}
+{"ts": 25, "type": "HOLD", "train": "57413", "until": 145}
+{"ts": 30, "type": "KPI", "waiting": 5, "on_platform": 0, "completed": 0}
+{"ts": 40, "type": "HOLD", "train": "57413", "until": 160}
+{"ts": 55, "type": "HOLD", "train": "57413", "until": 175}
+{"ts": 60, "type": "KPI", "waiting": 5, "on_platform": 0, "completed": 0}
+{"ts": 65, "type": "ARRIVE_PLAT", "train": "12001", "platform": "P1", "dwell_s": 90}
+{"ts": 65, "type": "ARRIVE_PLAT", "train": "12998", "platform": "P4", "dwell_s": 90}
+{"ts": 70, "type": "HOLD", "train": "57413", "until": 190}
+{"ts": 85, "type": "HOLD", "train": "57413", "until": 205}
+{"ts": 90, "type": "KPI", "waiting": 5, "on_platform": 2, "completed": 0}
+{"ts": 95, "type": "ARRIVE_PLAT", "train": "57412", "platform": "P5", "dwell_s": 60}
+{"ts": 100, "type": "HOLD", "train": "57413", "until": 220}
+{"ts": 115, "type": "HOLD", "train": "57413", "until": 235}
+{"ts": 120, "type": "KPI", "waiting": 4, "on_platform": 3, "completed": 0}
+{"ts": 130, "type": "HOLD", "train": "57413", "until": 250}
+{"ts": 130, "type": "PROCEED", "train": "40011"}
+{"ts": 135, "type": "HOLD", "train": "40011", "until": 255}
+{"ts": 135, "type": "PROCEED", "train": "40012"}
+{"ts": 145, "type": "HOLD", "train": "57413", "until": 265}
+{"ts": 150, "type": "KPI", "waiting": 2, "on_platform": 3, "completed": 0}
+{"ts": 155, "type": "DEPARTED", "train": "12001", "platform": "P1"}
+{"ts": 155, "type": "DEPARTED", "train": "57412", "platform": "P5"}
+{"ts": 155, "type": "DEPARTED", "train": "12998", "platform": "P4"}
+{"ts": 160, "type": "HOLD", "train": "57413", "until": 280}
+{"ts": 175, "type": "HOLD", "train": "57413", "until": 295}
+{"ts": 180, "type": "ARRIVE_PLAT", "train": "12002", "platform": "P2", "dwell_s": 90}
+{"ts": 180, "type": "KPI", "waiting": 2, "on_platform": 1, "completed": 3}
+{"ts": 190, "type": "ARRIVE_PLAT", "train": "12999", "platform": "P3", "dwell_s": 90}
+{"ts": 190, "type": "HOLD", "train": "57413", "until": 310}
+{"ts": 195, "type": "ARRIVE_PLAT", "train": "40012", "platform": "P1", "dwell_s": 45}
+{"ts": 205, "type": "HOLD", "train": "57413", "until": 325}
+{"ts": 210, "type": "KPI", "waiting": 2, "on_platform": 3, "completed": 3}
+{"ts": 220, "type": "HOLD", "train": "57413", "until": 340}
+{"ts": 235, "type": "HOLD", "train": "57413", "until": 355}
+{"ts": 240, "type": "DEPARTED", "train": "40012", "platform": "P1"}
+{"ts": 240, "type": "KPI", "waiting": 2, "on_platform": 2, "completed": 4}
+{"ts": 250, "type": "HOLD", "train": "57413", "until": 370}
+{"ts": 255, "type": "PROCEED", "train": "40011"}
+{"ts": 260, "type": "PROCEED", "train": "40011"}
+{"ts": 265, "type": "HOLD", "train": "57413", "until": 385}
+{"ts": 265, "type": "PROCEED", "train": "40011"}
+{"ts": 270, "type": "DEPARTED", "train": "12002", "platform": "P2"}
+{"ts": 270, "type": "KPI", "waiting": 1, "on_platform": 1, "completed": 5}
+{"ts": 270, "type": "PROCEED", "train": "40011"}
+{"ts": 275, "type": "PROCEED", "train": "40011"}
+{"ts": 280, "type": "DEPARTED", "train": "12999", "platform": "P3"}
+{"ts": 280, "type": "HOLD", "train": "57413", "until": 400}
+{"ts": 280, "type": "PROCEED", "train": "40011"}
+{"ts": 285, "type": "PROCEED", "train": "40011"}
+{"ts": 290, "type": "PROCEED", "train": "40011"}
+{"ts": 295, "type": "HOLD", "train": "57413", "until": 415}
+{"ts": 295, "type": "PROCEED", "train": "40011"}
+{"ts": 300, "type": "KPI", "waiting": 1, "on_platform": 0, "completed": 6}
+{"ts": 300, "type": "PROCEED", "train": "40011"}
+{"ts": 305, "type": "PROCEED", "train": "40011"}
+{"ts": 310, "type": "ARRIVE_PLAT", "train": "40011", "platform": "P1", "dwell_s": 45}
+{"ts": 330, "type": "KPI", "waiting": 1, "on_platform": 1, "completed": 6}
+{"ts": 355, "type": "DEPARTED", "train": "40011", "platform": "P1"}
+{"ts": 360, "type": "KPI", "waiting": 1, "on_platform": 0, "completed": 7}
+{"ts": 390, "type": "KPI", "waiting": 1, "on_platform": 0, "completed": 7}
+{"ts": 415, "type": "PROCEED", "train": "57413"}
+{"ts": 420, "type": "KPI", "waiting": 0, "on_platform": 0, "completed": 7}
+{"ts": 420, "type": "PROCEED", "train": "57413"}
+{"ts": 425, "type": "PROCEED", "train": "57413"}
+{"ts": 430, "type": "PROCEED", "train": "57413"}
+{"ts": 435, "type": "PROCEED", "train": "57413"}
+{"ts": 440, "type": "PROCEED", "train": "57413"}
+{"ts": 445, "type": "PROCEED", "train": "57413"}
+{"ts": 450, "type": "KPI", "waiting": 0, "on_platform": 0, "completed": 7}
+{"ts": 450, "type": "PROCEED", "train": "57413"}
+{"ts": 455, "type": "PROCEED", "train": "57413"}
+{"ts": 460, "type": "PROCEED", "train": "57413"}
+{"ts": 465, "type": "PROCEED", "train": "57413"}
+{"ts": 470, "type": "PROCEED", "train": "57413"}
+{"ts": 475, "type": "ARRIVE_PLAT", "train": "57413", "platform": "P6", "dwell_s": 60}
+{"ts": 480, "type": "KPI", "waiting": 0, "on_platform": 1, "completed": 7}
+{"ts": 510, "type": "KPI", "waiting": 0, "on_platform": 1, "completed": 7}
+{"ts": 535, "type": "DEPARTED", "train": "57413", "platform": "P6"}
